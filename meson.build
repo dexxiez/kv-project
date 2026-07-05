@@ -42,6 +42,6 @@ add_project_arguments(suppressed_warnings, language: 'c')
 # ---- Source files ------------------------------------------------------------
 sources = files('src/kv.c', 'src/main.c')
 
-inc = include_directories('include')
+inc = include_directories('inc')
 
 executable('kv', sources, include_directories: inc)
